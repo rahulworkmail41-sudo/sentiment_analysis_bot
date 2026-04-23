@@ -8,7 +8,7 @@ Now, the bot functionality will be expanded with AI service from MS Azure
 
 - Clone the repository
 ```bash
-git clone https://github.com/rahulworkmail41-sudo/sentiment_analysis_bot
+git clone https://github.com/rahulworkmail41-sudo/sentiment_analysis_bot.git
 ```
 - Activate your desired virtual environment
 - cd to the sentiment_analysis_bot folder
